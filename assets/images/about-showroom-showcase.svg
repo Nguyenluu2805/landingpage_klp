@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="arch-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EAF3FA"/>
+      <stop offset="55%" stop-color="#F7FBFF"/>
+      <stop offset="100%" stop-color="#E5F0F9"/>
+    </linearGradient>
+    <linearGradient id="oak-panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DFC4A4"/>
+      <stop offset="100%" stop-color="#C8A984"/>
+    </linearGradient>
+    <linearGradient id="pedestal-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#DCE6F0"/>
+      <stop offset="35%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#D1DCE8"/>
+    </linearGradient>
+    <linearGradient id="navy-card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A2E5C"/>
+      <stop offset="100%" stop-color="#0D4785"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- Architectural showroom interior -->
+  <rect width="800" height="600" fill="url(#arch-bg)"/>
+  <rect x="0" y="455" width="800" height="145" fill="#F2F6FA"/>
+  <line x1="0" y1="455" x2="800" y2="455" stroke="#D5E2EE" stroke-width="2"/>
+
+  <!-- Warm oak architectural slats on left & right -->
+  <g opacity="0.88">
+    <rect x="44" y="54" width="16" height="401" rx="3" fill="url(#oak-panel)"/>
+    <rect x="72" y="54" width="16" height="401" rx="3" fill="url(#oak-panel)"/>
+    <rect x="100" y="54" width="16" height="401" rx="3" fill="url(#oak-panel)"/>
+    <rect x="128" y="54" width="16" height="401" rx="3" fill="url(#oak-panel)"/>
+    <rect x="656" y="54" width="16" height="401" rx="3" fill="url(#oak-panel)"/>
+    <rect x="684" y="54" width="16" height="401" rx="3" fill="url(#oak-panel)"/>
+    <rect x="712" y="54" width="16" height="401" rx="3" fill="url(#oak-panel)"/>
+    <rect x="740" y="54" width="16" height="401" rx="3" fill="url(#oak-panel)"/>
+  </g>
+
+  <!-- Central Gallery Wall & Illuminated Arch -->
+  <rect x="172" y="46" width="456" height="409" rx="18" fill="#FFFFFF" stroke="#D7E5F2" stroke-width="2"/>
+  <path d="M260 455 V210 A140 140 0 0 1 540 210 V455 Z" fill="#F4F9FE" stroke="#DFECF7" stroke-width="2"/>
+  <circle cx="400" cy="245" r="145" fill="url(#halo)"/>
+
+  <!-- Showroom Pedestal + Hydro Device Silhouette -->
+  <ellipse cx="400" cy="480" rx="135" ry="18" fill="#0A2E5C" fill-opacity="0.1"/>
+  <rect x="318" y="340" width="164" height="135" rx="8" fill="url(#pedestal-grad)" stroke="#CBD8E6" stroke-width="1.5"/>
+  <rect x="312" y="334" width="176" height="12" rx="4" fill="#FFFFFF" stroke="#C5D4E4" stroke-width="1.2"/>
+  <!-- Countertop Hydrogen Pitcher Device on Pedestal -->
+  <rect x="352" y="274" width="96" height="60" rx="12" fill="#F6FAFD" stroke="#B7C8DA" stroke-width="1.5"/>
+  <rect x="352" y="322" width="96" height="5" rx="2.5" fill="#0095D9"/>
+  <rect x="364" y="188" width="72" height="86" rx="10" fill="#E0F3FD" fill-opacity="0.72" stroke="#9ACCE8" stroke-width="1.6"/>
+  <rect x="360" y="180" width="80" height="10" rx="4" fill="#CBD7E4"/>
+  <circle cx="400" cy="230" r="24" fill="#0095D9" fill-opacity="0.15"/>
+  <text x="400" y="236" text-anchor="middle" fill="#0A2E5C" font-size="18" font-weight="800" font-family="Be Vietnam Pro, Arial, sans-serif">H₂</text>
+
+  <!-- Floating Certification Card (Left) -->
+  <g transform="translate(76, 130)">
+    <rect width="194" height="118" rx="14" fill="#FFFFFF" stroke="#D3E4F3" stroke-width="1.5"/>
+    <circle cx="34" cy="36" r="16" fill="#E0F4FC"/>
+    <path d="M27 36 l5 5 l10 -10" fill="none" stroke="#0095D9" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="60" y="33" fill="#0A2E5C" font-size="13" font-weight="700" font-family="Be Vietnam Pro, Arial, sans-serif">CHÍNH HÃNG CO/CQ</text>
+    <text x="60" y="50" fill="#64748B" font-size="11" font-family="Be Vietnam Pro, Arial, sans-serif">Chuẩn Nhật Bản &amp; Châu Âu</text>
+    <rect x="18" y="68" width="158" height="1" fill="#E6EEF6"/>
+    <text x="18" y="90" fill="#0F1F38" font-size="12" font-weight="600" font-family="Be Vietnam Pro, Arial, sans-serif">Hội thảo chuyên gia &amp;</text>
+    <text x="18" y="106" fill="#0095D9" font-size="12" font-weight="700" font-family="Be Vietnam Pro, Arial, sans-serif">Trải nghiệm trực tiếp</text>
+  </g>
+
+  <!-- Floating 3-Region Presence Card (Right) -->
+  <g transform="translate(524, 158)">
+    <rect width="206" height="142" rx="14" fill="url(#navy-card)"/>
+    <text x="20" y="32" fill="#7DD3FC" font-size="11.5" font-weight="700" letter-spacing="0.8" font-family="Be Vietnam Pro, Arial, sans-serif">HỆ THỐNG TOÀN QUỐC</text>
+    <circle cx="26" cy="58" r="5" fill="#38BDF8"/>
+    <text x="40" y="62" fill="#FFFFFF" font-size="13" font-weight="600" font-family="Be Vietnam Pro, Arial, sans-serif">TP. Hồ Chí Minh (Trụ sở)</text>
+    <circle cx="26" cy="86" r="5" fill="#38BDF8"/>
+    <text x="40" y="90" fill="#FFFFFF" font-size="13" font-weight="600" font-family="Be Vietnam Pro, Arial, sans-serif">Hà Nội (VPĐD Miền Bắc)</text>
+    <circle cx="26" cy="114" r="5" fill="#38BDF8"/>
+    <text x="40" y="118" fill="#FFFFFF" font-size="13" font-weight="600" font-family="Be Vietnam Pro, Arial, sans-serif">Đà Nẵng (VPĐD Miền Trung)</text>
+  </g>
+
+  <!-- Subtle foreground badge -->
+  <g transform="translate(230, 502)">
+    <rect width="340" height="52" rx="26" fill="#FFFFFF" stroke="#D3E4F3" stroke-width="1.5"/>
+    <circle cx="30" cy="26" r="14" fill="#0A2E5C"/>
+    <text x="30" y="30" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800" font-family="Be Vietnam Pro, Arial, sans-serif">KLP</text>
+    <text x="54" y="23" fill="#0A2E5C" font-size="12.5" font-weight="700" font-family="Be Vietnam Pro, Arial, sans-serif">SHOWROOM KIM LONG PHÁT</text>
+    <text x="54" y="39" fill="#64748B" font-size="11" font-family="Be Vietnam Pro, Arial, sans-serif">Lan tỏa tri thức chăm sóc sức khỏe chủ động</text>
+  </g>
+</svg>

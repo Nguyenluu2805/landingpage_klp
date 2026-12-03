@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+
+  <defs>
+    <linearGradient id="studio-wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E7EFF7"/>
+      <stop offset="68%" stop-color="#F4F8FC"/>
+      <stop offset="100%" stop-color="#EDF4FA"/>
+    </linearGradient>
+    <linearGradient id="studio-floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7FAFD"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <radialGradient id="floor-caustic" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#BAE6FD" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#E0F2FE" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="drop-shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0A2E5C" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#0A2E5C" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0A2E5C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="metal-silver" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B8C4D0"/>
+      <stop offset="22%" stop-color="#ECEFF3"/>
+      <stop offset="48%" stop-color="#FFFFFF"/>
+      <stop offset="76%" stop-color="#CDD7E2"/>
+      <stop offset="100%" stop-color="#9BA9B8"/>
+    </linearGradient>
+    <linearGradient id="metal-champagne" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C8C3BA"/>
+      <stop offset="25%" stop-color="#EFECE6"/>
+      <stop offset="52%" stop-color="#FAF9F6"/>
+      <stop offset="78%" stop-color="#D7D2C8"/>
+      <stop offset="100%" stop-color="#B0AAA0"/>
+    </linearGradient>
+    <linearGradient id="pearl-white" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#DCE4ED"/>
+      <stop offset="24%" stop-color="#F7FAFC"/>
+      <stop offset="55%" stop-color="#FFFFFF"/>
+      <stop offset="82%" stop-color="#EDF2F7"/>
+      <stop offset="100%" stop-color="#CFD9E4"/>
+    </linearGradient>
+    <linearGradient id="navy-matte" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#071E3D"/>
+      <stop offset="28%" stop-color="#14427A"/>
+      <stop offset="55%" stop-color="#1B5294"/>
+      <stop offset="85%" stop-color="#0B2E59"/>
+      <stop offset="100%" stop-color="#061933"/>
+    </linearGradient>
+    <linearGradient id="glass-body" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C7E4F5" stop-opacity="0.55"/>
+      <stop offset="15%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="40%" stop-color="#E6F5FD" stop-opacity="0.32"/>
+      <stop offset="75%" stop-color="#D4EEFC" stop-opacity="0.4"/>
+      <stop offset="90%" stop-color="#FFFFFF" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#B7DDF2" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="water-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E0F4FD" stop-opacity="0.7"/>
+      <stop offset="55%" stop-color="#BAE6FD" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#7DD3FC" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="cyan-glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0EA5C6"/>
+    </linearGradient>
+    <radialGradient id="mist-glow" cx="50%" cy="65%" r="50%">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.38"/>
+      <stop offset="55%" stop-color="#E0F2FE" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="430" fill="url(#studio-wall)"/>
+  <rect y="430" width="800" height="170" fill="url(#studio-floor)"/>
+  <line x1="0" y1="430" x2="800" y2="430" stroke="#DCE7F2" stroke-width="1.5"/>
+  <ellipse cx="400" cy="485" rx="270" ry="48" fill="url(#floor-caustic)"/>
+
+  <ellipse cx="400" cy="488" rx="185" ry="22" fill="url(#drop-shadow)"/>
+  <!-- Minimalist Wellness Kit Box (Left) -->
+  <rect x="218" y="220" width="162" height="246" rx="14" fill="#FFFFFF" stroke="#C5D5E4" stroke-width="1.6"/>
+  <rect x="218" y="220" width="162" height="62" rx="14" fill="url(#cyan-glow)"/>
+  <rect x="218" y="268" width="162" height="14" fill="url(#cyan-glow)"/>
+  <circle cx="299" cy="252" r="18" fill="#FFFFFF" fill-opacity="0.22"/>
+  <text x="299" y="258" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="800" font-family="Be Vietnam Pro, Arial, sans-serif">H₂</text>
+  <rect x="246" y="310" width="106" height="8" rx="4" fill="#0A2E5C" fill-opacity="0.82"/>
+  <rect x="262" y="328" width="74" height="6" rx="3" fill="#94A3B8" fill-opacity="0.55"/>
+  <!-- Capsule Pods Preview inside Box Window -->
+  <rect x="248" y="356" width="28" height="72" rx="14" fill="#E0F4FC" stroke="#7DD3FC" stroke-width="1.4"/>
+  <rect x="285" y="356" width="28" height="72" rx="14" fill="#E0F4FC" stroke="#7DD3FC" stroke-width="1.4"/>
+  <rect x="322" y="356" width="28" height="72" rx="14" fill="#E0F4FC" stroke="#7DD3FC" stroke-width="1.4"/>
+
+  <!-- Clear Water Bottle + Non-electric Hydrogen Cap (Right) -->
+  <path d="M466 206 H510 L534 246 V452 Q534 468 518 468 H458 Q442 468 442 452 V246 Z" fill="url(#glass-body)" stroke="#91C3E0" stroke-width="1.8"/>
+  <path d="M448 264 H528 V450 Q528 462 516 462 H460 Q448 462 448 450 Z" fill="url(#water-fill)"/>
+  <rect x="460" y="258" width="10" height="186" rx="5" fill="#FFFFFF" fill-opacity="0.52"/>
+  <!-- Anysui Capsule Cap Assembly -->
+  <rect x="462" y="158" width="52" height="50" rx="10" fill="url(#pearl-white)" stroke="#B6C6D6" stroke-width="1.4"/>
+  <rect x="460" y="194" width="56" height="14" rx="4" fill="url(#cyan-glow)"/>
+  <circle cx="478" cy="430" r="3.5" fill="#FFFFFF" fill-opacity="0.9" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="0.9"/>
+    <circle cx="496" cy="418" r="4.5" fill="#FFFFFF" fill-opacity="0.85" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="0.9"/>
+    <circle cx="484" cy="385" r="4" fill="#FFFFFF" fill-opacity="0.9" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="0.9"/>
+    <circle cx="506" cy="366" r="3" fill="#FFFFFF" fill-opacity="0.85" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="0.9"/>
+    <circle cx="476" cy="342" r="4.2" fill="#FFFFFF" fill-opacity="0.85" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="0.9"/>
+    <circle cx="498" cy="314" r="3.5" fill="#FFFFFF" fill-opacity="0.9" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="0.9"/>
+    <circle cx="488" cy="286" r="3" fill="#FFFFFF" fill-opacity="0.85" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="0.9"/>
+
+</svg>

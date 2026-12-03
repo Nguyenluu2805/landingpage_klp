@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+
+  <defs>
+    <linearGradient id="studio-wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E7EFF7"/>
+      <stop offset="68%" stop-color="#F4F8FC"/>
+      <stop offset="100%" stop-color="#EDF4FA"/>
+    </linearGradient>
+    <linearGradient id="studio-floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7FAFD"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <radialGradient id="floor-caustic" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#BAE6FD" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#E0F2FE" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="drop-shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0A2E5C" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#0A2E5C" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0A2E5C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="metal-silver" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B8C4D0"/>
+      <stop offset="22%" stop-color="#ECEFF3"/>
+      <stop offset="48%" stop-color="#FFFFFF"/>
+      <stop offset="76%" stop-color="#CDD7E2"/>
+      <stop offset="100%" stop-color="#9BA9B8"/>
+    </linearGradient>
+    <linearGradient id="metal-champagne" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C8C3BA"/>
+      <stop offset="25%" stop-color="#EFECE6"/>
+      <stop offset="52%" stop-color="#FAF9F6"/>
+      <stop offset="78%" stop-color="#D7D2C8"/>
+      <stop offset="100%" stop-color="#B0AAA0"/>
+    </linearGradient>
+    <linearGradient id="pearl-white" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#DCE4ED"/>
+      <stop offset="24%" stop-color="#F7FAFC"/>
+      <stop offset="55%" stop-color="#FFFFFF"/>
+      <stop offset="82%" stop-color="#EDF2F7"/>
+      <stop offset="100%" stop-color="#CFD9E4"/>
+    </linearGradient>
+    <linearGradient id="navy-matte" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#071E3D"/>
+      <stop offset="28%" stop-color="#14427A"/>
+      <stop offset="55%" stop-color="#1B5294"/>
+      <stop offset="85%" stop-color="#0B2E59"/>
+      <stop offset="100%" stop-color="#061933"/>
+    </linearGradient>
+    <linearGradient id="glass-body" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C7E4F5" stop-opacity="0.55"/>
+      <stop offset="15%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="40%" stop-color="#E6F5FD" stop-opacity="0.32"/>
+      <stop offset="75%" stop-color="#D4EEFC" stop-opacity="0.4"/>
+      <stop offset="90%" stop-color="#FFFFFF" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#B7DDF2" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="water-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E0F4FD" stop-opacity="0.7"/>
+      <stop offset="55%" stop-color="#BAE6FD" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#7DD3FC" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="cyan-glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0EA5C6"/>
+    </linearGradient>
+    <radialGradient id="mist-glow" cx="50%" cy="65%" r="50%">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.38"/>
+      <stop offset="55%" stop-color="#E0F2FE" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="430" fill="url(#studio-wall)"/>
+  <rect y="430" width="800" height="170" fill="url(#studio-floor)"/>
+  <line x1="0" y1="430" x2="800" y2="430" stroke="#DCE7F2" stroke-width="1.5"/>
+  <ellipse cx="400" cy="485" rx="270" ry="48" fill="url(#floor-caustic)"/>
+
+  <ellipse cx="400" cy="488" rx="95" ry="18" fill="url(#drop-shadow)"/>
+  <!-- Bottle Electrolysis Base -->
+  <rect x="334" y="410" width="132" height="70" rx="14" fill="url(#metal-champagne)" stroke="#B5AFA6" stroke-width="1.2"/>
+  <rect x="334" y="454" width="132" height="6" fill="url(#cyan-glow)"/>
+  <circle cx="400" cy="434" r="9" fill="#FAF9F6" stroke="#9E988F" stroke-width="1.2"/>
+  <circle cx="400" cy="434" r="4" fill="#38BDF8"/>
+  <!-- Borosilicate Glass Body -->
+  <rect x="338" y="164" width="124" height="250" rx="10" fill="url(#glass-body)" stroke="#9CC7E0" stroke-width="1.8"/>
+  <!-- Water inside -->
+  <rect x="344" y="198" width="112" height="210" rx="6" fill="url(#water-fill)"/>
+  <ellipse cx="400" cy="198" rx="56" ry="7" fill="#FFFFFF" fill-opacity="0.72"/>
+  <!-- Glass highlight -->
+  <rect x="352" y="174" width="12" height="232" rx="6" fill="#FFFFFF" fill-opacity="0.55"/>
+  <!-- Hydrogen Micro-bubbles -->
+  <circle cx="382" cy="385" r="3" fill="#FFFFFF" fill-opacity="0.9" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="0.9"/>
+    <circle cx="402" cy="376" r="4" fill="#FFFFFF" fill-opacity="0.85" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="0.9"/>
+    <circle cx="418" cy="390" r="2.5" fill="#FFFFFF" fill-opacity="0.8" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="0.9"/>
+    <circle cx="374" cy="345" r="3.5" fill="#FFFFFF" fill-opacity="0.85" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="0.9"/>
+    <circle cx="396" cy="330" r="5" fill="#FFFFFF" fill-opacity="0.9" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="0.9"/>
+    <circle cx="422" cy="340" r="3" fill="#FFFFFF" fill-opacity="0.8" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="0.9"/>
+    <circle cx="388" cy="295" r="4" fill="#FFFFFF" fill-opacity="0.85" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="0.9"/>
+    <circle cx="412" cy="280" r="4.5" fill="#FFFFFF" fill-opacity="0.9" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="0.9"/>
+    <circle cx="376" cy="260" r="2.8" fill="#FFFFFF" fill-opacity="0.8" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="0.9"/>
+    <circle cx="400" cy="240" r="3.8" fill="#FFFFFF" fill-opacity="0.9" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="0.9"/>
+    <circle cx="425" cy="250" r="2.5" fill="#FFFFFF" fill-opacity="0.75" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="0.9"/>
+    <circle cx="392" cy="215" r="3" fill="#FFFFFF" fill-opacity="0.85" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="0.9"/>
+  <!-- Brushed Silver Cap -->
+  <rect x="346" y="114" width="108" height="48" rx="12" fill="url(#metal-champagne)" stroke="#B5AFA6" stroke-width="1.2"/>
+  <rect x="342" y="152" width="116" height="14" rx="5" fill="url(#metal-silver)" stroke="#AEBBC9" stroke-width="1"/>
+  <rect x="384" y="122" width="32" height="4" rx="2" fill="#FFFFFF" fill-opacity="0.65"/>
+
+</svg>

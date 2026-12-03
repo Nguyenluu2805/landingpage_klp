@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+
+  <defs>
+    <linearGradient id="studio-wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E7EFF7"/>
+      <stop offset="68%" stop-color="#F4F8FC"/>
+      <stop offset="100%" stop-color="#EDF4FA"/>
+    </linearGradient>
+    <linearGradient id="studio-floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7FAFD"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <radialGradient id="floor-caustic" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#BAE6FD" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#E0F2FE" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="drop-shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0A2E5C" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#0A2E5C" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0A2E5C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="metal-silver" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B8C4D0"/>
+      <stop offset="22%" stop-color="#ECEFF3"/>
+      <stop offset="48%" stop-color="#FFFFFF"/>
+      <stop offset="76%" stop-color="#CDD7E2"/>
+      <stop offset="100%" stop-color="#9BA9B8"/>
+    </linearGradient>
+    <linearGradient id="metal-champagne" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C8C3BA"/>
+      <stop offset="25%" stop-color="#EFECE6"/>
+      <stop offset="52%" stop-color="#FAF9F6"/>
+      <stop offset="78%" stop-color="#D7D2C8"/>
+      <stop offset="100%" stop-color="#B0AAA0"/>
+    </linearGradient>
+    <linearGradient id="pearl-white" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#DCE4ED"/>
+      <stop offset="24%" stop-color="#F7FAFC"/>
+      <stop offset="55%" stop-color="#FFFFFF"/>
+      <stop offset="82%" stop-color="#EDF2F7"/>
+      <stop offset="100%" stop-color="#CFD9E4"/>
+    </linearGradient>
+    <linearGradient id="navy-matte" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#071E3D"/>
+      <stop offset="28%" stop-color="#14427A"/>
+      <stop offset="55%" stop-color="#1B5294"/>
+      <stop offset="85%" stop-color="#0B2E59"/>
+      <stop offset="100%" stop-color="#061933"/>
+    </linearGradient>
+    <linearGradient id="glass-body" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C7E4F5" stop-opacity="0.55"/>
+      <stop offset="15%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="40%" stop-color="#E6F5FD" stop-opacity="0.32"/>
+      <stop offset="75%" stop-color="#D4EEFC" stop-opacity="0.4"/>
+      <stop offset="90%" stop-color="#FFFFFF" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#B7DDF2" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="water-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E0F4FD" stop-opacity="0.7"/>
+      <stop offset="55%" stop-color="#BAE6FD" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#7DD3FC" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="cyan-glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0EA5C6"/>
+    </linearGradient>
+    <radialGradient id="mist-glow" cx="50%" cy="65%" r="50%">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.38"/>
+      <stop offset="55%" stop-color="#E0F2FE" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="430" fill="url(#studio-wall)"/>
+  <rect y="430" width="800" height="170" fill="url(#studio-floor)"/>
+  <line x1="0" y1="430" x2="800" y2="430" stroke="#DCE7F2" stroke-width="1.5"/>
+  <ellipse cx="400" cy="485" rx="270" ry="48" fill="url(#floor-caustic)"/>
+
+  <ellipse cx="400" cy="492" rx="190" ry="22" fill="url(#drop-shadow)"/>
+  <!-- Under-sink Purifier Unit (Left) -->
+  <rect x="228" y="220" width="154" height="254" rx="20" fill="url(#pearl-white)" stroke="#C1D0DF" stroke-width="1.6"/>
+  <!-- Top Cartridge Cap -->
+  <rect x="228" y="206" width="154" height="36" rx="12" fill="url(#metal-silver)" stroke="#A6B6C6" stroke-width="1.2"/>
+  <!-- Vertical Blue Japanese Indicator Strip -->
+  <rect x="254" y="264" width="102" height="8" rx="4" fill="url(#cyan-glow)"/>
+  <rect x="262" y="286" width="86" height="6" rx="3" fill="#CBD8E6"/>
+  <rect x="222" y="466" width="166" height="12" rx="6" fill="#9FB0C2"/>
+
+  <!-- Flexible Pure Water Tubing -->
+  <path d="M382 224 H422 Q436 224 436 238 V430 Q436 446 452 446 H496" fill="none" stroke="#BAE6FD" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- Polished Chrome Gooseneck Faucet (Right) -->
+  <rect x="466" y="458" width="76" height="18" rx="6" fill="url(#metal-silver)" stroke="#9FB0C2" stroke-width="1.2"/>
+  <rect x="488" y="346" width="32" height="114" rx="6" fill="url(#metal-silver)" stroke="#9FB0C2" stroke-width="1.2"/>
+  <!-- Lever Handle -->
+  <rect x="520" y="396" width="42" height="10" rx="5" fill="url(#metal-silver)" stroke="#9FB0C2" stroke-width="1"/>
+  <!-- High Gooseneck Spout -->
+  <path d="M504 346 V206 A48 48 0 0 1 600 206 V258" fill="none" stroke="url(#metal-silver)" stroke-width="18" stroke-linecap="round"/>
+  <path d="M504 346 V206 A48 48 0 0 1 600 206 V258" fill="none" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="4" stroke-linecap="round"/>
+  <!-- Water Stream + Glass -->
+  <path d="M600 268 V402" stroke="#38BDF8" stroke-width="3.5" stroke-linecap="round" opacity="0.65"/>
+  <path d="M576 392 H624 L618 468 H582 Z" fill="url(#glass-body)" stroke="#8EC1DF" stroke-width="1.5"/>
+  <path d="M580 412 H620 L615 464 H585 Z" fill="url(#water-fill)"/>
+
+</svg>
