@@ -35,7 +35,7 @@
       badge: "Tiện lợi mang đi",
       price: "15.000.000 đ",
       isContactPrice: false,
-      image: "assets/images/prod-kijazu.svg",
+      image: "assets/images/prod-kijazu.png",
       description:
         "Bình tạo nước giàu Hydro cầm tay, nhỏ gọn, mang đi làm, đi học hay đi tập đều tiện.",
       highlights: [
@@ -54,7 +54,7 @@
       badge: "Công suất lớn",
       price: "858.000.000 đ",
       isContactPrice: false,
-      image: "assets/images/prod-h2ji1.jpg",
+      image: "assets/images/prod-h2ji1.png",
       description:
         "Máy hít khí Hydro công suất lớn, hít qua ống thở, phù hợp cho gia đình và cơ sở chăm sóc sức khỏe.",
       highlights: [
@@ -73,7 +73,7 @@
       badge: "Không cần điện",
       price: "138.000.000 đ",
       isContactPrice: false,
-      image: "assets/images/prod-days.svg",
+      image: "assets/images/prod-days.png",
       description:
         "Máy nạp khí Hydro vào chai nước, dùng được nhiều lần, không cần lắp đặt, không cần điện.",
       highlights: [
@@ -92,7 +92,7 @@
       badge: "Khuếch tán không gian",
       price: "69.000.000 đ",
       isContactPrice: false,
-      image: "assets/images/prod-flair.svg",
+      image: "assets/images/prod-flair.png",
       description:
         "Máy tạo khí Hydro khuếch tán trong phòng, vừa tạo khí Hydro vừa khuếch tán tinh dầu, dùng cho không gian sống và làm việc.",
       highlights: [
@@ -111,7 +111,7 @@
       badge: "Dùng pin nhỏ gọn",
       price: "46.000.000 đ",
       isContactPrice: false,
-      image: "assets/images/prod-flair-mini.svg",
+      image: "assets/images/prod-flair-mini.png",
       description:
         "Máy tạo khí Hydro nhỏ gọn, dùng pin, mang theo bên người rất tiện.",
       highlights: [
@@ -130,7 +130,7 @@
       badge: "Trải nghiệm Spa tại nhà",
       price: "46.000.000 đ",
       isContactPrice: false,
-      image: "assets/images/prod-spahare-ex.svg",
+      image: "assets/images/prod-spahare-ex.png",
       description:
         "Thiết bị tạo Hydro thả nổi trong bồn tắm, dùng khoảng 20 phút mỗi lần, cho trải nghiệm tắm thư giãn.",
       highlights: [
@@ -149,7 +149,7 @@
       badge: "Cấp nước nhanh",
       price: "959.000.000 đ",
       isContactPrice: false,
-      image: "assets/images/prod-h2jv3.svg",
+      image: "assets/images/prod-h2jv3.png",
       description:
         "Trạm cấp nước Hydro công suất lớn, lấy nước nhanh, phù hợp nơi đông người dùng.",
       highlights: [
@@ -168,7 +168,7 @@
       badge: "Tiết kiệm • Di động",
       price: "410.000 đ/hộp",
       isContactPrice: false,
-      image: "assets/images/prod-anysui.svg",
+      image: "assets/images/prod-anysui.png",
       description:
         "Bộ tạo khí Hydro nhỏ gọn, không dùng điện, dùng cho một chai nước, tiện mang đi.",
       highlights: [
@@ -187,7 +187,7 @@
       badge: "Chuẩn Châu Âu",
       price: "Liên hệ báo giá",
       isContactPrice: true,
-      image: "assets/images/prod-vision-water.svg",
+      image: "assets/images/prod-vision-water.png",
       description:
         "Máy lọc tổng đầu nguồn từ châu Âu, lọc nước cho cả gia đình, dùng cho sinh hoạt hằng ngày.",
       highlights: [
@@ -206,7 +206,7 @@
       badge: "Gọn nhẹ gầm bếp",
       price: "Liên hệ báo giá",
       isContactPrice: true,
-      image: "assets/images/prod-torayvino.svg",
+      image: "assets/images/prod-torayvino.png",
       description:
         "Máy lọc nước để gầm bếp từ Nhật Bản, lọc nước uống ngay tại vòi.",
       highlights: [
