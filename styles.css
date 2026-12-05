@@ -524,18 +524,20 @@ textarea {
   background-color: #eff4f9;
   box-shadow: var(--shadow-lg);
   border: 1px solid rgba(255, 255, 255, 0.9);
-  aspect-ratio: 4 / 3;
+  line-height: 0;
 }
 
 .hero-frame img {
   width: 100%;
-  height: 100%;
-  object-fit: contain;
+  height: auto;
+  aspect-ratio: 1024 / 571;
+  object-fit: cover;
+  object-position: center;
 }
 
 .hero-float-card {
   position: relative;
-  margin: -26px 20px 0;
+  margin: 14px 0 0;
   z-index: 2;
   display: flex;
   align-items: center;
@@ -597,7 +599,7 @@ textarea {
   overflow: hidden;
   box-shadow: var(--shadow-lg);
   border: 1px solid var(--border-subtle);
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 1024 / 646;
   background: var(--bg-card-tint);
 }
 
@@ -1985,6 +1987,8 @@ textarea {
   .hero-float-card {
     position: static;
     margin-top: 12px;
+    margin-left: 0;
+    margin-right: 0;
   }
   .partners-grid {
     grid-template-columns: 1fr;
@@ -1995,4 +1999,165 @@ textarea {
   .evidence-card {
     padding: 20px;
   }
+}
+
+/* ==========================================================================
+   REFINEMENT LAYER — simpler, calmer, more professional
+   (overrides earlier rules; keep at end of file)
+   ========================================================================== */
+:root {
+  --radius-lg: 16px;
+  --radius-md: 12px;
+  --radius-sm: 8px;
+  --shadow-sm: 0 1px 2px rgba(10, 46, 92, 0.04);
+  --shadow-md: 0 8px 24px rgba(10, 46, 92, 0.07);
+  --shadow-lg: 0 16px 40px rgba(10, 46, 92, 0.09);
+  --border-subtle: rgba(10, 46, 92, 0.09);
+  --header-height: 72px;
+}
+
+body { line-height: 1.7; }
+
+/* Rhythm & section backgrounds: white / tint alternating */
+.section { padding: 96px 0; }
+.section--ice { background-color: #ffffff; }
+#san-pham { background-color: var(--bg-glacial); }
+#doi-tac { background-color: #ffffff; }
+.section-header { margin-bottom: 52px; }
+
+/* Eyebrow: plain small caps label instead of pill */
+.eyebrow {
+  padding: 0;
+  background: none;
+  border-radius: 0;
+  color: var(--cyan-600);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+.eyebrow svg { display: none; }
+.consult-copy .eyebrow { background: none; color: #7dd3fc; }
+
+.section-title {
+  font-size: clamp(1.75rem, 2.6vw, 2.25rem);
+  letter-spacing: -0.015em;
+}
+.section-subtitle { color: var(--text-muted); font-size: 1.03rem; }
+
+/* Buttons: flatter, squarer */
+.btn {
+  border-radius: 10px;
+  padding: 13px 24px;
+  font-weight: 600;
+}
+.btn--sm { padding: 9px 16px; border-radius: 8px; }
+.btn--primary { box-shadow: none; }
+.btn--primary:hover { box-shadow: 0 6px 16px rgba(10, 46, 92, 0.2); transform: translateY(-1px); }
+.btn--cyan { box-shadow: none; }
+.btn--cyan:hover { box-shadow: 0 6px 16px rgba(2, 132, 199, 0.25); transform: translateY(-1px); }
+.btn--secondary { box-shadow: none; }
+.btn--secondary:hover { transform: translateY(-1px); }
+
+/* Header */
+.site-header { background: rgba(255, 255, 255, 0.94); }
+.nav-links a { font-weight: 500; color: var(--text-body); }
+.nav-links a:hover { color: var(--navy-900); }
+.hotline-pill { background: transparent; border-radius: 10px; }
+
+/* Hero */
+.hero { padding: 72px 0 96px; background: #f8fafd; }
+.hero-title { font-size: clamp(2rem, 3.2vw, 2.75rem); line-height: 1.22; }
+.hero-desc { color: var(--text-muted); font-size: 1.0625rem; }
+.hero .eyebrow { margin-bottom: 18px; }
+.hero-frame { box-shadow: var(--shadow-md); border: 1px solid var(--border-subtle); }
+.hero-float-card { box-shadow: var(--shadow-md); }
+.trust-item { font-weight: 500; color: var(--text-body); }
+
+/* Cards: thin border, no resting shadow, subtle hover */
+.value-card,
+.hydro-card,
+.evidence-card,
+.product-card,
+.partner-card,
+.metric-tile {
+  box-shadow: none;
+  border: 1px solid var(--border-subtle);
+}
+.value-card:hover,
+.hydro-card:hover,
+.evidence-card:hover,
+.product-card:hover,
+.partner-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--border-medium);
+}
+.product-card:hover .product-media img { transform: none; }
+
+/* About */
+.about-photo-frame { box-shadow: none; border: 1px solid var(--border-subtle); }
+.metric-tile { background: #ffffff; }
+.value-icon { background: var(--bg-glacial); border-radius: 10px; }
+
+/* Hydro section */
+.infographic-banner {
+  background: var(--bg-glacial);
+  border: none;
+  box-shadow: none;
+}
+.flow-step-icon { background: #ffffff; border-color: var(--border-cyan); }
+.hydro-card-num { background: none; padding: 0; color: var(--cyan-600); letter-spacing: 0.06em; text-transform: uppercase; font-size: 0.75rem; }
+.hydro-card-illus { background: var(--bg-glacial); border-radius: 12px; }
+.evidence-badge { background: none; padding: 0; color: var(--cyan-600); font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; }
+
+/* Products */
+.filter-btn { border-radius: 10px; border-width: 1px; background: #ffffff; }
+.filter-btn.is-active { box-shadow: none; }
+.product-media { background: #ffffff; border-bottom: 1px solid var(--border-subtle); }
+.product-badges .badge--highlight { display: none; }
+.badge--origin { background: #ffffff; border-radius: 8px; }
+.product-usage { color: var(--text-muted); text-transform: none; letter-spacing: 0; font-weight: 500; }
+.product-title { font-size: 1.0625rem; }
+.product-price { font-size: 1.1875rem; }
+
+/* Partners */
+.partner-logo-box { background: var(--bg-glacial); }
+.partner-origin { background: none; padding: 0; color: var(--cyan-600); font-weight: 600; }
+
+/* Consult band & forms */
+.consult-form-card { box-shadow: var(--shadow-lg); border-radius: 16px; }
+.form-control { border-width: 1px; }
+
+/* Floating dock: compact round icon buttons */
+.floating-dock { right: 20px; bottom: 20px; gap: 10px; }
+.dock-btn {
+  width: 52px;
+  height: 52px;
+  padding: 0;
+  justify-content: center;
+  border-radius: 50%;
+  box-shadow: 0 6px 18px rgba(10, 46, 92, 0.22);
+}
+.dock-btn span {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+.dock-btn svg { width: 22px; height: 22px; }
+
+/* Footer */
+.footer-bottom { padding-right: 90px; }
+
+/* Responsive restores */
+@media (max-width: 920px) {
+  .section { padding: 64px 0; }
+  .hero { padding: 40px 0 64px; }
+}
+@media (max-width: 768px) {
+  .footer-bottom { padding-right: 0; }
 }
